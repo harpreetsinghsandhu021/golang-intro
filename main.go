@@ -1,6 +1,9 @@
 package main
 
-import "practise/algorithmns"
+import (
+	"fmt"
+	"practise/algorithmns"
+)
 
 func main() {
 	// TestDeletion()
@@ -130,5 +133,14 @@ func main() {
 	// tree.Insert(30)
 	// algorithmns.PrintAVLTree(tree.Root, 0)
 
-	algorithmns.CarryOperations(123, 594)
+	// algorithmns.CarryOperations(123, 594)
+
+	arr := []int{170, 45, 75, 90, 802, 24, 2, 6}
+
+	fmt.Println("Original array:", arr)
+
+	// The RadixSort function sorts the slice in-place.
+	algorithmns.RadixSort(arr)
+
+	fmt.Println("Sorted array:  ", arr)
 }
